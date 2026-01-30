@@ -1,0 +1,170 @@
+[
+  {
+    "source_row_id": "1",
+    "issues": [
+      {
+        "field": "ip",
+        "type": "invalid_format"
+      }
+    ],
+    "recommended_actions": [
+      "Fix IP"
+    ]
+  },
+  {
+    "source_row_id": "2",
+    "issues": [
+      {
+        "field": "ip",
+        "type": "invalid_format"
+      }
+    ],
+    "recommended_actions": [
+      "Fix IP"
+    ]
+  },
+  {
+    "source_row_id": "3",
+    "issues": [
+      {
+        "field": "ip",
+        "type": "invalid_format"
+      }
+    ],
+    "recommended_actions": [
+      "Fix IP"
+    ]
+  },
+  {
+    "source_row_id": "4",
+    "issues": [
+      {
+        "field": "ip",
+        "type": "invalid_format"
+      }
+    ],
+    "recommended_actions": [
+      "Fix IP"
+    ]
+  },
+  {
+    "source_row_id": "6",
+    "issues": [
+      {
+        "field": "subnet_cidr",
+        "type": "missing"
+      }
+    ],
+    "recommended_actions": [
+      "Provide IPv4 CIDR"
+    ]
+  },
+  {
+    "source_row_id": "7",
+    "issues": [
+      {
+        "field": "subnet_cidr",
+        "type": "missing"
+      }
+    ],
+    "recommended_actions": [
+      "Provide IPv4 CIDR"
+    ]
+  },
+  {
+    "source_row_id": "8",
+    "issues": [
+      {
+        "field": "subnet_cidr",
+        "type": "missing"
+      }
+    ],
+    "recommended_actions": [
+      "Provide IPv4 CIDR"
+    ]
+  },
+  {
+    "source_row_id": "9",
+    "issues": [
+      {
+        "field": "ip",
+        "type": "invalid_format"
+      }
+    ],
+    "recommended_actions": [
+      "Fix IP"
+    ]
+  },
+  {
+    "source_row_id": "10",
+    "issues": [
+      {
+        "field": "ip",
+        "type": "invalid_format"
+      }
+    ],
+    "recommended_actions": [
+      "Fix IP"
+    ]
+  },
+  {
+    "source_row_id": "11",
+    "issues": [
+      {
+        "field": "subnet_cidr",
+        "type": "missing"
+      }
+    ],
+    "recommended_actions": [
+      "Provide IPv4 CIDR"
+    ]
+  },
+  {
+    "source_row_id": "12",
+    "issues": [
+      {
+        "field": "subnet_cidr",
+        "type": "missing"
+      }
+    ],
+    "recommended_actions": [
+      "Provide IPv4 CIDR"
+    ]
+  },
+  {
+    "source_row_id": "13",
+    "issues": [
+      {
+        "field": "subnet_cidr",
+        "type": "missing"
+      }
+    ],
+    "recommended_actions": [
+      "Provide IPv4 CIDR"
+    ]
+  },
+  {
+    "source_row_id": "14",
+    "issues": [
+      {
+        "field": "ip",
+        "type": "invalid_format"
+      }
+    ],
+    "recommended_actions": [
+      "Fix IP"
+    ]
+  },
+  {
+    "source_row_id": "15",
+    "issues": [
+      {
+        "field": "ip",
+        "type": "invalid_format"
+      }
+    ],
+    "recommended_actions": [
+      "Fix IP"
+    ]
+  }
+]
